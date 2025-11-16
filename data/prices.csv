@@ -1,0 +1,151 @@
+item,store,price_per_unit,unit
+rice,Big Bazaar,73.34,kg
+rice,Reliance Fresh,79.86,kg
+rice,D-Mart,74.91,kg
+rice,Local Market,67.49,kg
+rice,Spencer's,70.92,kg
+dal,Big Bazaar,106.23,kg
+dal,Reliance Fresh,139.08,kg
+dal,D-Mart,105.94,kg
+dal,Local Market,86.71,kg
+dal,Spencer's,116.18,kg
+onion,Big Bazaar,23.65,kg
+onion,Reliance Fresh,42.37,kg
+onion,D-Mart,23.68,kg
+onion,Local Market,22.26,kg
+onion,Spencer's,39.99,kg
+tomato,Big Bazaar,39.96,kg
+tomato,Reliance Fresh,26.49,kg
+tomato,D-Mart,43.82,kg
+tomato,Local Market,40.26,kg
+tomato,Spencer's,29.46,kg
+garlic,Big Bazaar,101.67,kg
+garlic,Reliance Fresh,92.02,kg
+garlic,D-Mart,85.31,kg
+garlic,Local Market,118.9,kg
+garlic,Spencer's,110.26,kg
+ginger,Big Bazaar,86.84,kg
+ginger,Reliance Fresh,98.65,kg
+ginger,D-Mart,112.25,kg
+ginger,Local Market,110.97,kg
+ginger,Spencer's,112.35,kg
+turmeric,Big Bazaar,56.47,100g
+turmeric,Reliance Fresh,53.62,100g
+turmeric,D-Mart,59.87,100g
+turmeric,Local Market,50.89,100g
+turmeric,Spencer's,39.69,100g
+cumin,Big Bazaar,47.07,100g
+cumin,Reliance Fresh,56.5,100g
+cumin,D-Mart,59.7,100g
+cumin,Local Market,36.4,100g
+cumin,Spencer's,44.45,100g
+coriander,Big Bazaar,22.18,100g
+coriander,Reliance Fresh,42.96,100g
+coriander,D-Mart,54.38,100g
+coriander,Local Market,42.79,100g
+coriander,Spencer's,41.16,100g
+chili powder,Big Bazaar,31.97,100g
+chili powder,Reliance Fresh,31.06,100g
+chili powder,D-Mart,23.5,100g
+chili powder,Local Market,26.67,100g
+chili powder,Spencer's,44.07,100g
+garam masala,Big Bazaar,29.15,100g
+garam masala,Reliance Fresh,49.53,100g
+garam masala,D-Mart,27.49,100g
+garam masala,Local Market,45.95,100g
+garam masala,Spencer's,52.43,100g
+paneer,Big Bazaar,265.96,kg
+paneer,Reliance Fresh,252.22,kg
+paneer,D-Mart,276.41,kg
+paneer,Local Market,252.0,kg
+paneer,Spencer's,316.46,kg
+chicken,Big Bazaar,346.02,kg
+chicken,Reliance Fresh,259.9,kg
+chicken,D-Mart,281.83,kg
+chicken,Local Market,273.69,kg
+chicken,Spencer's,220.95,kg
+potato,Big Bazaar,42.72,kg
+potato,Reliance Fresh,38.62,kg
+potato,D-Mart,37.32,kg
+potato,Local Market,28.44,kg
+potato,Spencer's,31.53,kg
+cauliflower,Big Bazaar,44.84,kg
+cauliflower,Reliance Fresh,46.91,kg
+cauliflower,D-Mart,33.15,kg
+cauliflower,Local Market,28.78,kg
+cauliflower,Spencer's,34.08,kg
+spinach,Big Bazaar,27.24,bunch
+spinach,Reliance Fresh,24.38,bunch
+spinach,D-Mart,24.07,bunch
+spinach,Local Market,27.15,bunch
+spinach,Spencer's,16.44,bunch
+flour,Big Bazaar,45.77,kg
+flour,Reliance Fresh,63.33,kg
+flour,D-Mart,55.11,kg
+flour,Local Market,69.79,kg
+flour,Spencer's,58.79,kg
+oil,Big Bazaar,191.38,liter
+oil,Reliance Fresh,160.76,liter
+oil,D-Mart,182.24,liter
+oil,Local Market,164.94,liter
+oil,Spencer's,191.26,liter
+ghee,Big Bazaar,158.91,liter
+ghee,Reliance Fresh,160.55,liter
+ghee,D-Mart,149.76,liter
+ghee,Local Market,198.86,liter
+ghee,Spencer's,149.12,liter
+mustard seeds,Big Bazaar,76.11,kg
+mustard seeds,Reliance Fresh,33.17,kg
+mustard seeds,D-Mart,51.34,kg
+mustard seeds,Local Market,40.71,kg
+mustard seeds,Spencer's,91.72,kg
+curry leaves,Big Bazaar,34.48,kg
+curry leaves,Reliance Fresh,97.69,kg
+curry leaves,D-Mart,84.98,kg
+curry leaves,Local Market,72.47,kg
+curry leaves,Spencer's,72.13,kg
+green chilies,Big Bazaar,85.34,kg
+green chilies,Reliance Fresh,76.95,kg
+green chilies,D-Mart,87.02,kg
+green chilies,Local Market,35.25,kg
+green chilies,Spencer's,85.29,kg
+lemon,Big Bazaar,5.56,piece
+lemon,Reliance Fresh,6.04,piece
+lemon,D-Mart,4.17,piece
+lemon,Local Market,6.64,piece
+lemon,Spencer's,6.14,piece
+yogurt,Big Bazaar,69.42,kg
+yogurt,Reliance Fresh,46.06,kg
+yogurt,D-Mart,53.56,kg
+yogurt,Local Market,74.1,kg
+yogurt,Spencer's,64.68,kg
+coconut,Big Bazaar,33.15,piece
+coconut,Reliance Fresh,49.14,piece
+coconut,D-Mart,37.73,piece
+coconut,Local Market,43.69,piece
+coconut,Spencer's,39.26,piece
+cashews,Big Bazaar,844.58,kg
+cashews,Reliance Fresh,649.85,kg
+cashews,D-Mart,862.39,kg
+cashews,Local Market,736.22,kg
+cashews,Spencer's,835.93,kg
+almonds,Big Bazaar,863.19,kg
+almonds,Reliance Fresh,769.27,kg
+almonds,D-Mart,628.58,kg
+almonds,Local Market,688.37,kg
+almonds,Spencer's,730.43,kg
+basmati rice,Big Bazaar,134.3,kg
+basmati rice,Reliance Fresh,164.74,kg
+basmati rice,D-Mart,126.98,kg
+basmati rice,Local Market,170.82,kg
+basmati rice,Spencer's,171.02,kg
+mint,Big Bazaar,12.97,bunch
+mint,Reliance Fresh,10.45,bunch
+mint,D-Mart,11.65,bunch
+mint,Local Market,15.62,bunch
+mint,Spencer's,14.48,bunch
+cilantro,Big Bazaar,12.14,bunch
+cilantro,Reliance Fresh,10.79,bunch
+cilantro,D-Mart,14.18,bunch
+cilantro,Local Market,18.92,bunch
+cilantro,Spencer's,17.2,bunch

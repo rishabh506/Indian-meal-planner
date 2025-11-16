@@ -1,0 +1,362 @@
+/* Indian Meal Planning System - Custom Styles */
+
+/* Main container with food pattern background */
+.main .block-container {
+    background: 
+        radial-gradient(circle at 20% 80%, rgba(255, 107, 107, 0.05) 0%, transparent 50%),
+        radial-gradient(circle at 80% 20%, rgba(254, 202, 87, 0.05) 0%, transparent 50%),
+        radial-gradient(circle at 40% 40%, rgba(72, 199, 116, 0.03) 0%, transparent 50%),
+        linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background-size: 400px 400px, 400px 400px, 400px 400px, cover;
+    background-position: 0 0, 200px 200px, 100px 100px, center;
+    background-repeat: repeat, repeat, repeat, no-repeat;
+    border-radius: 15px;
+    padding: 2rem;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    position: relative;
+    overflow: hidden;
+}
+
+.main .block-container::before {
+    content: "🍛 🍗 🥘 🫓 🍚 🥬 🌶️ 🧀 🥟 🍮";
+    position: absolute;
+    top: -50px;
+    left: -50px;
+    font-size: 200px;
+    opacity: 0.03;
+    transform: rotate(-15deg);
+    white-space: nowrap;
+    pointer-events: none;
+    z-index: 0;
+}
+
+/* Header styling */
+.main h1 {
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+/* Card styling for metrics */
+.stMetric {
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 10px;
+    padding: 1rem;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(10px);
+    transition: transform 0.3s ease;
+}
+
+.stMetric:hover {
+    transform: translateY(-2px);
+}
+
+/* Sidebar styling */
+.sidebar .sidebar-content {
+    background: linear-gradient(180deg, #ff6b6b 0%, #feca57 100%);
+    border-radius: 0 15px 15px 0;
+}
+
+/* Button styling */
+.stButton > button {
+    background: linear-gradient(45deg, #ff6b6b, #feca57);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    padding: 0.5rem 1.5rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(255, 107, 107, 0.3);
+}
+
+.stButton > button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(255, 107, 107, 0.4);
+}
+
+/* Selectbox styling */
+.stSelectbox > div > div {
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 10px;
+    border: 2px solid #ff6b6b;
+}
+
+/* Slider styling */
+.stSlider > div > div > div {
+    background: linear-gradient(90deg, #ff6b6b, #feca57);
+}
+
+/* Dataframe styling */
+.stDataFrame {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Expander styling */
+.stExpander {
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 10px;
+    border: 1px solid rgba(255, 107, 107, 0.3);
+}
+
+/* Success message styling */
+.stSuccess {
+    background: linear-gradient(45deg, #48c774, #3ec46d);
+    border-radius: 10px;
+    color: white;
+}
+
+/* Warning message styling */
+.stWarning {
+    background: linear-gradient(45deg, #ffdd57, #ffc107);
+    border-radius: 10px;
+    color: #333;
+}
+
+/* Error message styling */
+.stError {
+    background: linear-gradient(45deg, #ff3860, #ff1744);
+    border-radius: 10px;
+    color: white;
+}
+
+/* Info message styling */
+.stInfo {
+    background: linear-gradient(45deg, #3298dc, #2185d0);
+    border-radius: 10px;
+    color: white;
+}
+
+/* Food emoji animations */
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+@keyframes float-up {
+    0% {
+        transform: translateY(100vh) rotate(0deg);
+        opacity: 0;
+    }
+    10% {
+        opacity: 0.1;
+    }
+    90% {
+        opacity: 0.1;
+    }
+    100% {
+        transform: translateY(-100px) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@keyframes food-dance {
+    0%, 100% { transform: scale(1) rotate(0deg); }
+    25% { transform: scale(1.1) rotate(5deg); }
+    50% { transform: scale(1) rotate(-5deg); }
+    75% { transform: scale(1.1) rotate(5deg); }
+}
+
+@keyframes celebrate {
+    0% {
+        transform: translate(-50%, -50%) scale(0) rotate(0deg);
+        opacity: 1;
+    }
+    50% {
+        transform: translate(-50%, -50%) scale(1.5) rotate(180deg);
+    }
+    100% {
+        transform: translate(-50%, -50%) scale(1) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+.food-emoji {
+    animation: bounce 2s infinite;
+}
+
+.floating-food {
+    position: fixed;
+    font-size: 2rem;
+    opacity: 0.1;
+    pointer-events: none;
+    z-index: -1;
+    animation: float-up 15s infinite linear;
+}
+
+.loading-food {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+    font-size: 3rem;
+    animation: food-dance 2s ease-in-out infinite;
+}
+
+.success-celebration {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 5rem;
+    z-index: 9999;
+    animation: celebrate 1s ease-out;
+    pointer-events: none;
+}
+
+/* Recipe card hover effect */
+.recipe-card {
+    transition: all 0.3s ease;
+    background: linear-gradient(145deg, #ffffff, #f8f9fa);
+    border-radius: 15px;
+    padding: 1.5rem;
+    margin: 1rem 0;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    border-left: 5px solid;
+    position: relative;
+    overflow: hidden;
+}
+
+.recipe-card::before {
+    content: "🍛";
+    position: absolute;
+    top: -20px;
+    right: -20px;
+    font-size: 80px;
+    opacity: 0.1;
+    transform: rotate(15deg);
+}
+
+.recipe-card.vegetarian {
+    border-left-color: #48c774;
+}
+
+.recipe-card.vegetarian::before {
+    content: "🥬";
+}
+
+.recipe-card.non-vegetarian {
+    border-left-color: #ff6b6b;
+}
+
+.recipe-card.non-vegetarian::before {
+    content: "🍗";
+}
+
+.recipe-card:hover {
+    transform: scale(1.02);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Shopping list item styling */
+.shopping-item {
+    background: linear-gradient(135deg, #f8f9fa, #ffffff);
+    border-radius: 10px;
+    padding: 1rem;
+    margin: 0.5rem 0;
+    border-left: 4px solid #ff6b6b;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.shopping-item::before {
+    content: "🛒";
+    position: absolute;
+    top: 5px;
+    right: 10px;
+    font-size: 20px;
+    opacity: 0.3;
+}
+
+.shopping-item:hover {
+    transform: translateX(5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* Pantry item styling */
+.pantry-item {
+    background: linear-gradient(135deg, #d4edda, #c3e6cb);
+    border-radius: 10px;
+    padding: 1rem;
+    margin: 0.5rem 0;
+    border-left: 4px solid #28a745;
+    position: relative;
+    overflow: hidden;
+}
+
+.pantry-item::before {
+    content: "🥫";
+    position: absolute;
+    top: 5px;
+    right: 10px;
+    font-size: 20px;
+    opacity: 0.3;
+}
+
+.pantry-item.expiring {
+    background: linear-gradient(135deg, #fff3cd, #ffeaa7);
+    border-left-color: #ffc107;
+}
+
+.pantry-item.expiring::before {
+    content: "⏰";
+}
+
+.pantry-item.expired {
+    background: linear-gradient(135deg, #f8d7da, #f5c6cb);
+    border-left-color: #dc3545;
+}
+
+.pantry-item.expired::before {
+    content: "❌";
+}
+
+/* Chart container styling */
+.js-plotly-plot {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Tab styling */
+.stTabs [data-baseweb="tab-list"] {
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 10px 10px 0 0;
+}
+
+.stTabs [data-baseweb="tab"] {
+    background: transparent;
+    border-radius: 10px 10px 0 0;
+}
+
+/* Indian theme colors */
+:root {
+    --saffron: #ff6b6b;
+    --turmeric: #feca57;
+    --basil: #48c774;
+    --cardamom: #3298dc;
+    --cinnamon: #764ba2;
+}
+
+/* Loading animation */
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.loading-spinner {
+    animation: spin 2s linear infinite;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .main .block-container {
+        padding: 1rem;
+    }
+    
+    .stMetric {
+        margin: 0.5rem 0;
+    }
+}
