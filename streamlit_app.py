@@ -5,10 +5,14 @@ import plotly.graph_objects as go
 from datetime import datetime
 import sys
 import os
+import importlib
 
 # Add src directory to path
 sys.path.append(os.path.join(os.path.dirname(__file__), 'src'))
 
+# Import and reload to ensure latest changes
+from src import meal_planner
+importlib.reload(meal_planner)
 from src.meal_planner import MealPlanner
 from src.shopping_agent import ShoppingAgent
 from src.utils import load_recipes, load_prices, load_pantry

@@ -51,7 +51,7 @@ class MealPlanner:
                 weights = 1 / (available_recipes['time_mins'] + 1)
             else:
                 # Weekend: more flexible
-                weights = [1] * len(available_recipes)
+                weights = pd.Series([1] * len(available_recipes))
             
             weights = weights / weights.sum()
             selected_recipe = available_recipes.sample(1, weights=weights).iloc[0]
